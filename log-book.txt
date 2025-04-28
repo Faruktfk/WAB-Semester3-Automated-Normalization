@@ -1,0 +1,4 @@
+--------- 28.04.2025 - version 3 -----------------
+
+wab3 now works for nf1 but with m2m splitting.
+
