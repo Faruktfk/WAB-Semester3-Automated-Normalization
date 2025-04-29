@@ -2,3 +2,16 @@
 
 wab3 now works for nf1 but with m2m splitting.
 
+
+
+--------- 28.04.2025 - version 4 -----------------
+Decided NOT to split, since for 2NF i need to find partial dependencies by cross checking
+
+
+--------- 28.04.2025 - version 3 - {again} -----------------
+Decided to split, because not splitting makes the task much more complex. 
+(I'd need duplicated rows in every combination after making attributes atomic)
+
+In splitted tables, I only have to check in each table, whether the non-key-columns really depend on the whole key.
+
+
