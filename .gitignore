@@ -1,2 +1,6 @@
-/data/
+/data/DBs/*.db
+/data/*.db
+/data/test*
 /venv/
+/screenshots/
+output.*
